@@ -1,8 +1,7 @@
 ### namedadude
 
-Software engineer working at the boundary of native systems and dynamic runtimes.
+I'm a software engineer who works on the intersection of native systems and dynamic runtime environments. Most of my work is focused on low-level system stuff, like memory management and embedding scripting engines in high-performance applications. I use languages like Rust, C, and C++ to build the core tools and internals of the system, as well as performance-critical components. For scripting layers and engine integration, I leverage languages like Lua and Luau.
 
-Most of my work involves low-level systems, memory management, and embedding scripting engines into high-performance environments. I use Rust, C, and C++ for core tooling, internals, and performance-critical modules, while leveraging Lua and Luau for scripting layers, bytecode manipulation, and engine integrations.
 
 ---
 
